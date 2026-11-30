@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复盘取证报告 · retrolens</title><style>
+:root{--ink:#1c1f23;--sub:#5d646e;--line:#e3e0d8;--paper:#fbfaf6;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;
+ line-height:1.65;font-size:15px}
+.wrap{max-width:960px;margin:0 auto;padding:48px 28px 72px}
+.kicker{font-size:12px;letter-spacing:.18em;color:var(--sub);text-transform:uppercase}
+h1{font-size:30px;margin:6px 0 12px;font-weight:650;letter-spacing:-.01em}
+h2{font-size:17px;margin:40px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.meta{color:var(--sub);font-size:13px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.meta code{background:#f1eee6;padding:1px 5px;border-radius:3px;font-size:12px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.kpi b{display:block;font-size:26px;font-weight:650;letter-spacing:-.02em}
+.kpi span{font-size:12px;color:var(--sub)}
+.grade{display:inline-block;margin-left:8px;font-size:12px;padding:1px 7px;border-radius:99px;
+ border:1px solid var(--line);color:var(--sub);vertical-align:3px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-weight:600;color:var(--sub);font-size:12px;padding:6px 8px;
+ border-bottom:1px solid var(--line)}
+td{padding:9px 8px;border-bottom:1px solid #efece4;vertical-align:top}
+td.id{color:var(--sub);font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;color:#fff;white-space:nowrap}
+.ev{color:var(--sub);font-size:12px}
+.fail{color:#b3352c;font-weight:600}
+.todo li{margin:6px 0}
+.todo .who{font-weight:600}
+pre{background:#f3f0e8;border:1px solid var(--line);border-radius:6px;padding:10px 12px;
+ font-size:12px;overflow-x:auto}
+footer{margin-top:48px;padding-top:14px;border-top:1px solid var(--line);color:var(--sub);font-size:12px}
+</style></head>
+<body><div class="wrap">
+<div class="kicker">retrolens · 复盘取证报告</div>
+<h1>retrolens<span class="grade">等级 A</span></h1>
+<div class="meta">
+<span>项目 <code>C:\Users\Administrator\WorkBuddy\挑战资料包\C9_lsa\retrolens</code></span>
+<span>49 个文件 / 4711 行</span>
+<span>复盘 <code>docs/AAR.md</code></span>
+<span>生成 2026-11-30T05:01:22Z</span>
+</div>
+
+<div class="kpis">
+<div class="kpi"><b>100.0%</b><span>证据命中率（支持+部分 / 有锚点）</span></div>
+<div class="kpi"><b>0</b><span>矛盾（数字与实测冲突）</span></div>
+<div class="kpi"><b>0</b><span>空话（只有形容词）</span></div>
+<div class="kpi"><b>60.0%</b><span>锚点率（有锚点 / 陈述）</span></div>
+</div>
+
+<h2>判定分布</h2>
+<div><div style='display:flex;align-items:center;gap:10px;margin:5px 0;font-size:12px'><span style='width:44px;color:var(--sub)'>支持</span><span style='flex:1;background:#efece4;border-radius:3px;height:14px;overflow:hidden'><span style='display:block;height:14px;width:34%;background:#2f7d5d'></span></span><span style='width:28px;text-align:right;font-variant-numeric:tabular-nums'>10</span></div><div style='display:flex;align-items:center;gap:10px;margin:5px 0;font-size:12px'><span style='width:44px;color:var(--sub)'>部分</span><span style='flex:1;background:#efece4;border-radius:3px;height:14px;overflow:hidden'><span style='display:block;height:14px;width:17%;background:#7a8f3a'></span></span><span style='width:28px;text-align:right;font-variant-numeric:tabular-nums'>5</span></div><div style='display:flex;align-items:center;gap:10px;margin:5px 0;font-size:12px'><span style='width:44px;color:var(--sub)'>待核</span><span style='flex:1;background:#efece4;border-radius:3px;height:14px;overflow:hidden'><span style='display:block;height:14px;width:34%;background:#6b7280'></span></span><span style='width:28px;text-align:right;font-variant-numeric:tabular-nums'>10</span></div><div style='display:flex;align-items:center;gap:10px;margin:5px 0;font-size:12px'><span style='width:44px;color:var(--sub)'>计划</span><span style='flex:1;background:#efece4;border-radius:3px;height:14px;overflow:hidden'><span style='display:block;height:14px;width:10%;background:#9aa1ab'></span></span><span style='width:28px;text-align:right;font-variant-numeric:tabular-nums'>3</span></div><div style='display:flex;align-items:center;gap:10px;margin:5px 0;font-size:12px'><span style='width:44px;color:var(--sub)'>例证</span><span style='flex:1;background:#efece4;border-radius:3px;height:14px;overflow:hidden'><span style='display:block;height:14px;width:3%;background:#888'></span></span><span style='width:28px;text-align:right;font-variant-numeric:tabular-nums'>1</span></div></div>
+<p class="ev">陈述 25 条，计划 3 条（计划是承诺，不计入分母）。
+总体覆盖率 60.0% · 空话率 0.0% · 每条陈述平均 0.64 条可核证据</p>
+
+<h2>逐条判定</h2>
+<table><thead><tr><th>#</th><th>判定</th><th>断言</th><th>证据</th></tr></thead>
+<tbody><tr><td class='id'>C01</td><td><span class='chip' style='background:#2f7d5d'>支持</span></td><td>交付了 `retrolens/cli.py`，提供 scan / facts / claims / check / diff / profile 六个子命令。</td><td class='ev'>retrolens/cli.py OK</td></tr><tr><td class='id'>C02</td><td><span class='chip' style='background:#2f7d5d'>支持</span></td><td>判定逻辑集中在 `retrolens/verify.py`，共七档，其中两档专门表达&quot;我核不了&quot;。</td><td class='ev'>retrolens/verify.py OK</td></tr><tr><td class='id'>C03</td><td><span class='chip' style='background:#2f7d5d'>支持</span></td><td>数字绑定规则在 `retrolens/facts.py`，靠量词优先 + 邻近名词 + 子集守卫 + 全局量词四道闸。</td><td class='ev'>retrolens/facts.py OK</td></tr><tr><td class='id'>C04</td><td><span class='chip' style='background:#2f7d5d'>支持</span></td><td>断言切分在 `retrolens/claims.py`，支持目录锚点、手工折行合并、去 Markdown 强调、表格数据行。</td><td class='ev'>retrolens/claims.py OK</td></tr><tr><td class='id'>C05</td><td><span class='chip' style='background:#7a8f3a'>部分</span></td><td>回归脚本 `tools/regress.py` 与语料清单 `tools/corpora.json`，跑 6 份真实历史复盘。</td><td class='ev'>tools/regress.py OK · tools/corpora.json OK · 6份 ?</td></tr><tr><td class='id'>C06</td><td><span class='chip' style='background:#7a8f3a'>部分</span></td><td>单元测试 104 个全部通过，日志在 `artifacts/test.log`。</td><td class='ev'>artifacts/test.log OK · 104个 ?</td></tr><tr><td class='id'>C07</td><td><span class='chip' style='background:#6b7280'>待核</span></td><td>提交历史按 W1–W8 八个里程碑推进，每个里程碑一次提交，可用 `git log --oneline` 复核。</td><td class='ev'>—</td></tr><tr><td class='id'>C08</td><td><span class='chip' style='background:#7a8f3a'>部分</span></td><td>W5 的回归记录在 `docs/regression-W5.md`，删掉了 4 条会冤枉人的判定。</td><td class='ev'>docs/regression-W5.md OK · 4条 ?</td></tr><tr><td class='id'>C09</td><td><span class='chip' style='background:#2f7d5d'>支持</span></td><td>规则文档 `docs/rules.md` 把每条判定条件写成可手算的清单。</td><td class='ev'>docs/rules.md OK</td></tr><tr><td class='id'>C10</td><td><span class='chip' style='background:#7a8f3a'>部分</span></td><td>设计取舍记录在 `docs/design.md`，含 4 个被明确放弃的方案。</td><td class='ev'>docs/design.md OK · 4个 ?</td></tr><tr><td class='id'>C11</td><td><span class='chip' style='background:#2f7d5d'>支持</span></td><td>单文件 HTML 报告在 `retrolens/render_html.py`，零外链、零 JS。</td><td class='ev'>retrolens/render_html.py OK</td></tr><tr><td class='id'>C12</td><td><span class='chip' style='background:#7a8f3a'>部分</span></td><td>CI 覆盖 3 个操作系统 × 3 个 Python 版本，配置在 `.github/workflows/ci.yml`。</td><td class='ev'>.github/workflows/ci.yml OK · 3个 ? · 3个 ?</td></tr><tr><td class='id'>C13</td><td><span class='chip' style='background:#6b7280'>待核</span></td><td>演示语料 `examples/demo_project` 故意写坏，用来验证&quot;坏复盘长什么样&quot;。</td><td class='ev'>—</td></tr><tr><td class='id'>C14</td><td><span class='chip' style='background:#2f7d5d'>支持</span></td><td>预提交脚本 `tools/pre-commit.sh` 先跑单测再自审。</td><td class='ev'>tools/pre-commit.sh OK</td></tr><tr><td class='id'>C15</td><td><span class='chip' style='background:#2f7d5d'>支持</span></td><td>版本 1.0.0，变更记录在 `CHANGELOG.md`，许可证见 `LICENSE`。</td><td class='ev'>CHANGELOG.md OK</td></tr><tr><td class='id'>C16</td><td><span class='chip' style='background:#6b7280'>待核</span></td><td>先做&quot;能不能核&quot;再做&quot;核得准&quot;：W1–W2 只做锚点核验，把判定跑通，W5 才敢拿真实语料来打。</td><td class='ev'>—</td></tr><tr><td class='id'>C17</td><td><span class='chip' style='background:#6b7280'>待核</span></td><td>真实语料回归：6 份历史复盘一次性暴露了 4 处误判矛盾，这是 fixture 永远测不出来的。</td><td class='ev'>6份 ?</td></tr><tr><td class='id'>C18</td><td><span class='chip' style='background:#2f7d5d'>支持</span></td><td>把误判当一级 bug：每次误判都写进 `docs/regression-W5.md`，并且改的是规则不是数据。</td><td class='ev'>docs/regression-W5.md OK</td></tr><tr><td class='id'>C19</td><td><span class='chip' style='background:#2f7d5d'>支持</span></td><td>自己检查自己：`docs/AAR.md` 就是 dogfood 的输入，改完规则立刻能看到自己的分数变化。</td><td class='ev'>docs/AAR.md OK</td></tr><tr><td class='id'>C20</td><td><span class='chip' style='background:#6b7280'>待核</span></td><td>首版主指标&quot;断言覆盖率&quot;是错的：真实语料只有 0%–6%，等于惩罚把话说完整的人。</td><td class='ev'>0% ? · 6% ?</td></tr><tr><td class='id'>C21</td><td><span class='chip' style='background:#888'>例证</span></td><td>首版用关键词优先级绑数字，把&quot;提交 2 次，代码 35 行&quot;里的 35 判成提交数。</td><td class='ev'>2次 (git.commits) X · 35行 ?</td></tr><tr><td class='id'>C22</td><td><span class='chip' style='background:#6b7280'>待核</span></td><td>首版没有折行合并，C4C 的复盘被切成 4 条残句。</td><td class='ev'>4条 ?</td></tr><tr><td class='id'>C23</td><td><span class='chip' style='background:#6b7280'>待核</span></td><td>上一版读不到表格，C4C 的锚点率是 0%；W9 补上表格解析后升到 10.6%，但合并单元格会被拼成一句。</td><td class='ev'>0% ? · 10.6% ?</td></tr><tr><td class='id'>C24</td><td><span class='chip' style='background:#6b7280'>待核</span></td><td>本周动力 8 分。</td><td class='ev'>—</td></tr><tr><td class='id'>C25</td><td><span class='chip' style='background:#6b7280'>待核</span></td><td>变化原因：W5 的误判让工具第一次显得&quot;值得被人用&quot;，之前只是在满足自己。</td><td class='ev'>—</td></tr><tr><td class='id'>C26</td><td><span class='chip' style='background:#6b7280'>待核</span></td><td>需要调整：把&quot;误判&quot;当成产品指标盯住，而不是当成 bug 列表。</td><td class='ev'>—</td></tr><tr><td class='id'>C27</td><td><span class='chip' style='background:#9aa1ab'>计划</span></td><td>表格里的多值列（如「A / B / C」）拆成独立锚点，而不是拼成一句。</td><td class='ev'>—</td></tr><tr><td class='id'>C28</td><td><span class='chip' style='background:#9aa1ab'>计划</span></td><td>给 `--root` 加自动推断：从断言里的相对路径反推证据根。</td><td class='ev'>—</td></tr><tr><td class='id'>C29</td><td><span class='chip' style='background:#9aa1ab'>计划</span></td><td>用 `docs/user-test.md` 的 5 分钟测试收一轮真人反馈。</td><td class='ev'>docs/user-test.md OK</td></tr></tbody></table>
+
+<h2>需要改写的地方</h2>
+<p class='ev'>没有需要改写的断言。</p>
+
+
+<h2>复算</h2>
+<pre>retrolens check C:\Users\Administrator\WorkBuddy\挑战资料包\C9_lsa\retrolens --aar docs/AAR.md --fail-under 60 --fail-on-contradiction</pre>
+<footer>由 retrolens 生成 · 判定规则见 docs/rules.md · 每条结论都可用上面的命令重算</footer>
+</div></body></html>

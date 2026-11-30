@@ -1,0 +1,966 @@
+{
+  "schema": "retrolens.report/1",
+  "generated_at": "2026-11-30T05:01:22Z",
+  "project": {
+    "root": "C:\\Users\\Administrator\\WorkBuddy\\挑战资料包\\C9_lsa\\retrolens",
+    "files": 49,
+    "loc": 4711
+  },
+  "aar": "C:\\Users\\Administrator\\WorkBuddy\\挑战资料包\\C9_lsa\\retrolens\\docs\\AAR.md",
+  "facts": {
+    "files.count": 49,
+    "files.bytes": 188009,
+    "loc.total": 4711,
+    "git.commits": 8,
+    "git.first_date": "2026-11-29",
+    "git.last_date": "2026-11-29",
+    "git.authors": [
+      "lsa"
+    ],
+    "git.dirty": true,
+    "tests.source": "artifacts/test.log"
+  },
+  "metrics": {
+    "claims": 29,
+    "stated": 25,
+    "plan": 3,
+    "example": 1,
+    "counts": {
+      "SUPPORTED": 10,
+      "PARTIAL": 5,
+      "UNSUPPORTED": 0,
+      "CONTRADICTED": 0,
+      "UNVERIFIABLE": 10,
+      "VAPOR": 0,
+      "PLAN": 3,
+      "EXAMPLE": 1
+    },
+    "anchored": 15,
+    "evidence_rate": 100.0,
+    "anchor_rate": 60.0,
+    "coverage_percent": 60.0,
+    "vapor_rate": 0.0,
+    "evidence_density": 0.64,
+    "contradictions": 0,
+    "checked_claims": 15,
+    "cross_conflicts": 0,
+    "duplicates": 0,
+    "grade": "A"
+  },
+  "conflicts": [],
+  "duplicates": [],
+  "claims": [
+    {
+      "id": "C01",
+      "line": 7,
+      "text": "交付了 `retrolens/cli.py`，提供 scan / facts / claims / check / diff / profile 六个子命令。",
+      "kind": "delivery",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "retrolens/cli.py",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "SUPPORTED",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "retrolens/cli.py",
+          "ok": true,
+          "detail": "文件存在（280 行）",
+          "strength": "strong"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "line": 8,
+      "text": "判定逻辑集中在 `retrolens/verify.py`，共七档，其中两档专门表达\"我核不了\"。",
+      "kind": "other",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "retrolens/verify.py",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "SUPPORTED",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "retrolens/verify.py",
+          "ok": true,
+          "detail": "文件存在（100 行）",
+          "strength": "strong"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "line": 9,
+      "text": "数字绑定规则在 `retrolens/facts.py`，靠量词优先 + 邻近名词 + 子集守卫 + 全局量词四道闸。",
+      "kind": "other",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "retrolens/facts.py",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "SUPPORTED",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "retrolens/facts.py",
+          "ok": true,
+          "detail": "文件存在（203 行）",
+          "strength": "strong"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "line": 10,
+      "text": "断言切分在 `retrolens/claims.py`，支持目录锚点、手工折行合并、去 Markdown 强调、表格数据行。",
+      "kind": "test",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "retrolens/claims.py",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "SUPPORTED",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "retrolens/claims.py",
+          "ok": true,
+          "detail": "文件存在（310 行）",
+          "strength": "strong"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "line": 11,
+      "text": "回归脚本 `tools/regress.py` 与语料清单 `tools/corpora.json`，跑 6 份真实历史复盘。",
+      "kind": "test",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "tools/regress.py",
+          "start": null,
+          "end": null
+        },
+        {
+          "path": "tools/corpora.json",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [
+        {
+          "value": 6.0,
+          "unit": "份",
+          "at": 53
+        }
+      ],
+      "verdict": "PARTIAL",
+      "note": "部分锚点可核，其余需人工确认",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "tools/regress.py",
+          "ok": true,
+          "detail": "文件存在（73 行）",
+          "strength": "strong"
+        },
+        {
+          "kind": "file",
+          "pointer": "tools/corpora.json",
+          "ok": true,
+          "detail": "文件存在（8 行）",
+          "strength": "strong"
+        },
+        {
+          "kind": "number",
+          "pointer": "6份",
+          "ok": null,
+          "detail": "无法判断这个数量的口径",
+          "strength": "weak"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "line": 12,
+      "text": "单元测试 104 个全部通过，日志在 `artifacts/test.log`。",
+      "kind": "test",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "artifacts/test.log",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [
+        {
+          "value": 104.0,
+          "unit": "个",
+          "at": 5
+        }
+      ],
+      "verdict": "PARTIAL",
+      "note": "部分锚点可核，其余需人工确认",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "artifacts/test.log",
+          "ok": true,
+          "detail": "文件存在（0 行）",
+          "strength": "strong"
+        },
+        {
+          "kind": "number",
+          "pointer": "104个",
+          "ok": null,
+          "detail": "未找到测试日志",
+          "strength": "weak"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "line": 13,
+      "text": "提交历史按 W1–W8 八个里程碑推进，每个里程碑一次提交，可用 `git log --oneline` 复核。",
+      "kind": "other",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "UNVERIFIABLE",
+      "note": "没有可核锚点",
+      "evidence": []
+    },
+    {
+      "id": "C08",
+      "line": 14,
+      "text": "W5 的回归记录在 `docs/regression-W5.md`，删掉了 4 条会冤枉人的判定。",
+      "kind": "test",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "docs/regression-W5.md",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [
+        {
+          "value": 4.0,
+          "unit": "条",
+          "at": 38
+        }
+      ],
+      "verdict": "PARTIAL",
+      "note": "部分锚点可核，其余需人工确认",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "docs/regression-W5.md",
+          "ok": true,
+          "detail": "文件存在（114 行）",
+          "strength": "strong"
+        },
+        {
+          "kind": "number",
+          "pointer": "4条",
+          "ok": null,
+          "detail": "无法判断这个数量的口径",
+          "strength": "weak"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "line": 15,
+      "text": "规则文档 `docs/rules.md` 把每条判定条件写成可手算的清单。",
+      "kind": "delivery",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "docs/rules.md",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "SUPPORTED",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "docs/rules.md",
+          "ok": true,
+          "detail": "文件存在（76 行）",
+          "strength": "strong"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "line": 16,
+      "text": "设计取舍记录在 `docs/design.md`，含 4 个被明确放弃的方案。",
+      "kind": "other",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "docs/design.md",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [
+        {
+          "value": 4.0,
+          "unit": "个",
+          "at": 27
+        }
+      ],
+      "verdict": "PARTIAL",
+      "note": "部分锚点可核，其余需人工确认",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "docs/design.md",
+          "ok": true,
+          "detail": "文件存在（81 行）",
+          "strength": "strong"
+        },
+        {
+          "kind": "number",
+          "pointer": "4个",
+          "ok": null,
+          "detail": "无法判断这个数量的口径",
+          "strength": "weak"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "line": 17,
+      "text": "单文件 HTML 报告在 `retrolens/render_html.py`，零外链、零 JS。",
+      "kind": "other",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "retrolens/render_html.py",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "SUPPORTED",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "retrolens/render_html.py",
+          "ok": true,
+          "detail": "文件存在（157 行）",
+          "strength": "strong"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "line": 18,
+      "text": "CI 覆盖 3 个操作系统 × 3 个 Python 版本，配置在 `.github/workflows/ci.yml`。",
+      "kind": "public",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": ".github/workflows/ci.yml",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [
+        {
+          "value": 3.0,
+          "unit": "个",
+          "at": 6
+        },
+        {
+          "value": 3.0,
+          "unit": "个",
+          "at": 16
+        }
+      ],
+      "verdict": "PARTIAL",
+      "note": "部分锚点可核，其余需人工确认",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": ".github/workflows/ci.yml",
+          "ok": true,
+          "detail": "文件存在（32 行）",
+          "strength": "strong"
+        },
+        {
+          "kind": "number",
+          "pointer": "3个",
+          "ok": null,
+          "detail": "无法判断这个数量的口径",
+          "strength": "weak"
+        },
+        {
+          "kind": "number",
+          "pointer": "3个",
+          "ok": null,
+          "detail": "疑似子集口径（模块/脚本/其中…），需人工确认",
+          "strength": "weak"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "line": 19,
+      "text": "演示语料 `examples/demo_project` 故意写坏，用来验证\"坏复盘长什么样\"。",
+      "kind": "other",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "UNVERIFIABLE",
+      "note": "没有可核锚点",
+      "evidence": []
+    },
+    {
+      "id": "C14",
+      "line": 20,
+      "text": "预提交脚本 `tools/pre-commit.sh` 先跑单测再自审。",
+      "kind": "other",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "tools/pre-commit.sh",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "SUPPORTED",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "tools/pre-commit.sh",
+          "ok": true,
+          "detail": "文件存在（8 行）",
+          "strength": "strong"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "line": 21,
+      "text": "版本 1.0.0，变更记录在 `CHANGELOG.md`，许可证见 `LICENSE`。",
+      "kind": "other",
+      "section": "做了什么",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "CHANGELOG.md",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "SUPPORTED",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "CHANGELOG.md",
+          "ok": true,
+          "detail": "文件存在（36 行）",
+          "strength": "strong"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "line": 25,
+      "text": "先做\"能不能核\"再做\"核得准\"：W1–W2 只做锚点核验，把判定跑通，W5 才敢拿真实语料来打。",
+      "kind": "other",
+      "section": "哪些有效",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "UNVERIFIABLE",
+      "note": "没有可核锚点",
+      "evidence": []
+    },
+    {
+      "id": "C17",
+      "line": 26,
+      "text": "真实语料回归：6 份历史复盘一次性暴露了 4 处误判矛盾，这是 fixture 永远测不出来的。",
+      "kind": "test",
+      "section": "哪些有效",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [
+        {
+          "value": 6.0,
+          "unit": "份",
+          "at": 7
+        }
+      ],
+      "verdict": "UNVERIFIABLE",
+      "note": "无法判断这个数量的口径",
+      "evidence": [
+        {
+          "kind": "number",
+          "pointer": "6份",
+          "ok": null,
+          "detail": "无法判断这个数量的口径",
+          "strength": "weak"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "line": 27,
+      "text": "把误判当一级 bug：每次误判都写进 `docs/regression-W5.md`，并且改的是规则不是数据。",
+      "kind": "fix",
+      "section": "哪些有效",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "docs/regression-W5.md",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "SUPPORTED",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "docs/regression-W5.md",
+          "ok": true,
+          "detail": "文件存在（114 行）",
+          "strength": "strong"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "line": 28,
+      "text": "自己检查自己：`docs/AAR.md` 就是 dogfood 的输入，改完规则立刻能看到自己的分数变化。",
+      "kind": "other",
+      "section": "哪些有效",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "docs/AAR.md",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "SUPPORTED",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "docs/AAR.md",
+          "ok": true,
+          "detail": "文件存在（47 行）",
+          "strength": "strong"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "line": 32,
+      "text": "首版主指标\"断言覆盖率\"是错的：真实语料只有 0%–6%，等于惩罚把话说完整的人。",
+      "kind": "test",
+      "section": "哪些无效",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [
+        {
+          "value": 0.0,
+          "unit": "%",
+          "at": 23
+        },
+        {
+          "value": 6.0,
+          "unit": "%",
+          "at": 26
+        }
+      ],
+      "verdict": "UNVERIFIABLE",
+      "note": "百分比口径不明（不是覆盖率）",
+      "evidence": [
+        {
+          "kind": "number",
+          "pointer": "0%",
+          "ok": null,
+          "detail": "百分比口径不明（不是覆盖率）",
+          "strength": "weak"
+        },
+        {
+          "kind": "number",
+          "pointer": "6%",
+          "ok": null,
+          "detail": "百分比口径不明（不是覆盖率）",
+          "strength": "weak"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "line": 33,
+      "text": "首版用关键词优先级绑数字，把\"提交 2 次，代码 35 行\"里的 35 判成提交数。",
+      "kind": "other",
+      "section": "哪些无效",
+      "is_plan": false,
+      "is_example": true,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [
+        {
+          "value": 2.0,
+          "unit": "次",
+          "at": 18
+        },
+        {
+          "value": 35.0,
+          "unit": "行",
+          "at": 25
+        }
+      ],
+      "verdict": "EXAMPLE",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "number",
+          "pointer": "2次 (git.commits)",
+          "ok": false,
+          "detail": "声称 2 / 实测 8",
+          "strength": "strong"
+        },
+        {
+          "kind": "number",
+          "pointer": "35行",
+          "ok": null,
+          "detail": "口径不明：未说明是单个文件还是全项目行数",
+          "strength": "weak"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "line": 34,
+      "text": "首版没有折行合并，C4C 的复盘被切成 4 条残句。",
+      "kind": "other",
+      "section": "哪些无效",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [
+        {
+          "value": 4.0,
+          "unit": "条",
+          "at": 20
+        }
+      ],
+      "verdict": "UNVERIFIABLE",
+      "note": "无法判断这个数量的口径",
+      "evidence": [
+        {
+          "kind": "number",
+          "pointer": "4条",
+          "ok": null,
+          "detail": "无法判断这个数量的口径",
+          "strength": "weak"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "line": 35,
+      "text": "上一版读不到表格，C4C 的锚点率是 0%；W9 补上表格解析后升到 10.6%，但合并单元格会被拼成一句。",
+      "kind": "metric",
+      "section": "哪些无效",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [
+        {
+          "value": 0.0,
+          "unit": "%",
+          "at": 19
+        },
+        {
+          "value": 10.6,
+          "unit": "%",
+          "at": 35
+        }
+      ],
+      "verdict": "UNVERIFIABLE",
+      "note": "百分比口径不明（不是覆盖率）",
+      "evidence": [
+        {
+          "kind": "number",
+          "pointer": "0%",
+          "ok": null,
+          "detail": "百分比口径不明（不是覆盖率）",
+          "strength": "weak"
+        },
+        {
+          "kind": "number",
+          "pointer": "10.6%",
+          "ok": null,
+          "detail": "百分比口径不明（不是覆盖率）",
+          "strength": "weak"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "line": 39,
+      "text": "本周动力 8 分。",
+      "kind": "motivation",
+      "section": "动力检查",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "UNVERIFIABLE",
+      "note": "没有可核锚点",
+      "evidence": []
+    },
+    {
+      "id": "C25",
+      "line": 40,
+      "text": "变化原因：W5 的误判让工具第一次显得\"值得被人用\"，之前只是在满足自己。",
+      "kind": "other",
+      "section": "动力检查",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "UNVERIFIABLE",
+      "note": "没有可核锚点",
+      "evidence": []
+    },
+    {
+      "id": "C26",
+      "line": 41,
+      "text": "需要调整：把\"误判\"当成产品指标盯住，而不是当成 bug 列表。",
+      "kind": "fix",
+      "section": "动力检查",
+      "is_plan": false,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "UNVERIFIABLE",
+      "note": "没有可核锚点",
+      "evidence": []
+    },
+    {
+      "id": "C27",
+      "line": 45,
+      "text": "表格里的多值列（如「A / B / C」）拆成独立锚点，而不是拼成一句。",
+      "kind": "other",
+      "section": "下周计划",
+      "is_plan": true,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "PLAN",
+      "note": "",
+      "evidence": []
+    },
+    {
+      "id": "C28",
+      "line": 46,
+      "text": "给 `--root` 加自动推断：从断言里的相对路径反推证据根。",
+      "kind": "test",
+      "section": "下周计划",
+      "is_plan": true,
+      "is_example": false,
+      "is_table": false,
+      "paths": [],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "PLAN",
+      "note": "",
+      "evidence": []
+    },
+    {
+      "id": "C29",
+      "line": 47,
+      "text": "用 `docs/user-test.md` 的 5 分钟测试收一轮真人反馈。",
+      "kind": "test",
+      "section": "下周计划",
+      "is_plan": true,
+      "is_example": false,
+      "is_table": false,
+      "paths": [
+        {
+          "path": "docs/user-test.md",
+          "start": null,
+          "end": null
+        }
+      ],
+      "hashes": [],
+      "urls": [],
+      "numbers": [],
+      "verdict": "PLAN",
+      "note": "",
+      "evidence": [
+        {
+          "kind": "file",
+          "pointer": "docs/user-test.md",
+          "ok": true,
+          "detail": "文件存在（49 行）",
+          "strength": "strong"
+        }
+      ]
+    }
+  ]
+}

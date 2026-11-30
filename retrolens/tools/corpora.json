@@ -1,0 +1,8 @@
+[
+  {"name": "C6-web-app", "project": "../../C6交付", "aar": "../../C6交付/AAR.md", "roots": ["../../"]},
+  {"name": "C3-群内参与", "project": "../../C3交付", "aar": "../../C3交付/lsa_C3_七维AAR.md", "roots": ["../../"]},
+  {"name": "C5A-GitHub入门", "project": "../../C5A交付", "aar": "../../C5A交付/lsa_C5A_AAR.md", "roots": ["../../", "C:/Users/Administrator/Desktop/实验班/Elite20挑战资料/挑战_C5A GitHub 入门与仓库理解_x5c6t1_完整资料"]},
+  {"name": "C4D-Agent技能", "project": "../../outputs/c4d", "aar": "../../outputs/c4d/lsa_C4D_AAR.md", "roots": ["../../outputs"]},
+  {"name": "C8-真实项目", "project": "../../C8_lsa", "aar": "../../C8_lsa/lsa_C8_AAR_W1.md", "roots": ["../../"]},
+  {"name": "C4C-作业求解", "project": "../../outputs/C4C_提交_lsa", "aar": "../../outputs/C4C_提交_lsa/lsa_C4C_AAR.md", "roots": ["../../outputs"]}
+]

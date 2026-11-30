@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retrolens"
+version = "1.1.0"
+description = "复盘透镜：把 AAR 里的每句断言钉到文件、代码行、提交与事实上"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "lsa"}]
+keywords = ["aar", "retrospective", "evidence", "audit", "cli"]
+
+[project.scripts]
+retrolens = "retrolens.cli:main"
+
+[tool.setuptools]
+packages = ["retrolens"]

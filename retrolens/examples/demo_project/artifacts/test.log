@@ -1,0 +1,12 @@
+test_add (test_calc.TestCalc) ... ok
+test_div (test_calc.TestCalc) ... ok
+test_div_zero (test_calc.TestCalc) ... ok
+test_mul (test_calc.TestCalc) ... ok
+test_percent (test_calc.TestCalc) ... ok
+test_safe_div (test_calc.TestCalc) ... ok
+test_sub (test_calc.TestCalc) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
