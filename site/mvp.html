@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>retrolens · MVP 展示</title>
+<style>
+:root{--ink:#1b1e22;--sub:#5c636d;--line:#e2dfd6;--paper:#fbfaf5;--card:#fff;--accent:#2f6f5e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.7;font-size:15px}
+.wrap{max-width:860px;margin:0 auto;padding:56px 26px 80px}
+.kicker{font-size:12px;letter-spacing:.2em;color:var(--sub);text-transform:uppercase}
+h1{font-size:34px;margin:8px 0 10px;letter-spacing:-.02em;font-weight:680}
+h1 small{font-size:14px;color:var(--sub);font-weight:400;letter-spacing:0;margin-left:8px}
+.lede{font-size:17px;color:#333;border-left:3px solid var(--accent);padding-left:14px;margin:18px 0 30px}
+h2{font-size:16px;margin:38px 0 12px;padding-bottom:7px;border-bottom:1px solid var(--line)}
+pre{background:#f4f1e8;border:1px solid var(--line);border-radius:7px;padding:12px 14px;font-size:12.5px;overflow-x:auto;line-height:1.55}
+code{font-family:ui-monospace,Consolas,monospace}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+th{text-align:left;font-size:12px;color:var(--sub);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:7px 8px;border-bottom:1px solid #efebe2;vertical-align:top}
+td.id{color:var(--sub);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;background:#e8f0ec;color:#2f6f5e;white-space:nowrap}
+.tag.zero{background:#f3e9e7;color:#a8443a}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px 0 6px}
+.meta div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:11px 13px}
+.meta b{display:block;font-size:22px;letter-spacing:-.02em}
+.meta span{font-size:11.5px;color:var(--sub)}
+.note{font-size:13px;color:var(--sub)}
+footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="kicker">C9 MVP ｜ Week 1 可展示产出</div>
+<h1>retrolens<small>复盘透镜</small></h1>
+<p class="lede">别人帮你写复盘，我帮你查复盘。<br>
+把 AAR 拆成一条条断言，再把每条断言钉到它引用的文件、代码行、提交和实测数字上。</p>
+
+<div class="meta">
+<div><b>5</b><span>演示项目文件数</span></div>
+<div><b>11</b><span>拆出的断言</span></div>
+<div><b>8</b><span>带锚点（可核）</span></div>
+<div><b>29</b><span>通过的单元测试</span></div>
+</div>
+<p class="note">数据来自本页下方的真实运行记录，命令可原样复现。</p>
+
+<h2>一、它先看清项目里有什么</h2>
+<pre><code>$ python -m retrolens.cli scan examples/demo_project
+root      : ...\retrolens\examples\demo_project
+files     : 5
+bytes     : 2174
+lines     : 107
+by ext    : md=2, py=2, log=1</code></pre>
+<p class="note">没有任何判断，只是把"可核的东西"列出来：路径、体积、行数、类型。后面所有结论都建立在这张清单上。</p>
+
+<h2>二、再把复盘拆成断言</h2>
+<pre><code>$ python -m retrolens.cli claims examples/demo_AAR.md
+ID   KIND        ANCH  TEXT
+C01  delivery    1     MVP 交付了 `src/calc.py`，包含四则运算与百分比。
+C02  fix         1     修复了除零崩溃，根因是没有捕获 `ZeroDivisionError`（见 `src/calc.py:18-21`）。
+C03  test        1     单元测试 7 个全部通过。
+C04  other       2     共提交 2 次，代码 35 行。
+C05  delivery    1     交付物共 9 个文件。
+C06  metric      1     覆盖率提升到 92%。
+C07  public      1     已开源到 https://github.com/lsa/demo-project 。
+C08  test        1     把测试日志落在 `artifacts/test.log` 里，方便复核。
+C09  metric      0     整体质量显著提升，协作非常顺畅。
+C10  other       0     第一版直接用 print 调试，浪费了半小时。
+C11  test        0     接入 CI，把 `python -m unittest` 挂到 push 钩子上。
+
+claims=11  with_anchor=8</code></pre>
+
+<table>
+<thead><tr><th>断言</th><th>拆出来的锚点</th><th>它能回答什么</th></tr></thead>
+<tbody>
+<tr><td class="id">C01</td><td>文件 <code>src/calc.py</code></td><td>这个文件在不在？</td></tr>
+<tr><td class="id">C02</td><td>文件 + 行区间 18–21</td><td>行号有没有越界？那几行在写什么？</td></tr>
+<tr><td class="id">C03</td><td>数量 7 + 单位「个」+ 名词「测试」</td><td>测试日志里是不是真有 7 个通过？</td></tr>
+<tr><td class="id">C05</td><td>数量 9 + 单位「个」+ 名词「文件」</td><td>项目里到底有几个文件？</td></tr>
+<tr><td class="id">C07</td><td>外链 1 条</td><td>离线判不了 → 标记"待核"，不硬判</td></tr>
+<tr><td class="id">C09</td><td><span class="tag zero">0 个</span></td><td>只有形容词，没有任何落点 → 空话候选</td></tr>
+</tbody>
+</table>
+
+<h2>三、这一周真正做出来的东西</h2>
+<table>
+<thead><tr><th>模块</th><th>作用</th><th>行数</th></tr></thead>
+<tbody>
+<tr><td><code>inventory.py</code></td><td>目录扫描、行数、扩展名分布、按文件名回退查找</td><td>129</td></tr>
+<tr><td><code>claims.py</code></td><td>断言切分（跳过标题/表格/代码块）、五类锚点抽取</td><td>187</td></tr>
+<tr><td><code>util.py</code></td><td>路径归一（Windows 反斜杠/反引号/引号）、编码容错、行数计算</td><td>99</td></tr>
+<tr><td><code>cli.py</code></td><td><code>scan</code> / <code>claims</code> 两个子命令，<code>--json</code> 落盘</td><td>100</td></tr>
+<tr><td><code>tests/</code></td><td>29 个单元测试：路径归一、代码块跳过、折行、版本号不是路径…</td><td>223</td></tr>
+</tbody>
+</table>
+
+<h2>四、怎么复现</h2>
+<pre><code>git clone &lt;repo&gt; &amp;&amp; cd retrolens
+python -m unittest discover -s tests -t .      # 29 passed
+python -m retrolens.cli scan examples/demo_project
+python -m retrolens.cli claims examples/demo_AAR.md</code></pre>
+<p class="note">零第三方依赖，Python 3.8+，Windows / macOS / Linux 同一份代码。</p>
+
+<h2>五、这一周没做、也不假装做了的</h2>
+<p class="note">
+判定逻辑、证据核验、报告生成都在 W2 之后——本页只展示"拆得开"这件事。<br>
+演示 AAR 是我故意写坏的：里面有一个数量对不上（C05）、一句空话（C09）、一条判不了的外链（C07）。
+它们在第 2 周变成了真实的判定结果，也成了后面所有规则的第一个测试用例。
+</p>
+
+<footer>lsa ｜ C9 自驱项目 ｜ W1 里程碑：提交 bdec736 ｜ 29 个单元测试通过</footer>
+</div>
+</body>
+</html>
